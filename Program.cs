@@ -89,10 +89,14 @@ namespace i
             {
                 try
                 {
-                    Console.WriteLine("Введите радиус круга, ширину и высоту прямоугольника, а также стороны треугольника (через запятую):");
+                    Console.WriteLine("Калькулятор геометрических фигур");
+                    Console.WriteLine("Введите данные через запятую:");
+                    Console.WriteLine("- радиус круга");
+                    Console.WriteLine("- ширина и высота прямоугольника");
+                    Console.WriteLine("- три стороны треугольника");
+                    Console.WriteLine("Пример: 5, 4, 3, 3, 4, 5");
                     string input = Console.ReadLine();
                     string[] parts = input.Split(',');
-
                     if (parts.Length < 6)
                         throw new FormatException("Недостаточно данных. Введите 6 чисел.");
 
